@@ -1,3 +1,4 @@
+![ModVarietyPack](http://i.imgur.com/AoDloic.png)    
 #Welcome to the ModVarietyPack wiki!
 
 Not much here, yet. :cry:  
