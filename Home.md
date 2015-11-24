@@ -1,0 +1,7 @@
+#Welcome to the ModVarietyPack wiki!
+
+Not much here, yet. :cry:  
+If you are playing with the modpack and want to add useful information to this wiki, send me a pull request! :+1: 
+
+- Cheatsheet: Plants / Growing
+- Cheatcheet: Beds
