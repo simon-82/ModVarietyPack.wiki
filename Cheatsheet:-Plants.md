@@ -24,7 +24,8 @@
     
     Base        (GrowTime 5.1, Yield 7, NutritionRaw .05)    Strawberry
     Tier I      (GrowTime 4.9, Yield 8, NutritionRaw .06)    Blueberry
-    Tier II     (GrowTime 4.5, Yield 8, NutritionRaw .07)    Cloudberry, Pineapple
+    Tier II     (GrowTime 4.5, Yield 8, NutritionRaw .07)    Cloudberry
+                (GrowTime 4.5, Yield 8, NutritionRaw .125)   Pineapple
     Tier III    (GrowTime 4.4, Yield 10, NutritionRaw .08)   Gooseberry, Watermelon
     
     Tier IV     FruitTrees (Not destroyed when harvested)
@@ -43,3 +44,5 @@
     Tier II     watered soil       (Plants: fertilityMin 1.2, fertilityFactorGrowthRate 0.3)
     Tier III    enriched soil      (Plants: fertilityMin 1.4, fertilityFactorGrowthRate 0.0)
     Tier IV     enriched soil      (Plants: fertilityMin 1.4, fertilityFactorGrowthRate 0.0)
+    
+    * All Ressource Plants = Base
