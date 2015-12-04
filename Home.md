@@ -2,8 +2,9 @@
 #Welcome to the ModVarietyPack wiki!       
 Pages in this wiki:     
 
-- ModPack installation
-    - [Modpack Installation: Mac](https://github.com/simon-82/ModVarietyPack/wiki/ModPack-Installation:-Mac)      
+- Installation
+    - [Modpack Installation: Mac](https://github.com/simon-82/ModVarietyPack/wiki/ModPack-Installation:-Mac) 
+    - [Modpack Installation: Windows](https://github.com/simon-82/ModVarietyPack/wiki/ModPack-Installation:-Windows)
 
 - Information
     - [Research Tree](https://github.com/simon-82/ModVarietyPack/wiki/Research-Tree)
