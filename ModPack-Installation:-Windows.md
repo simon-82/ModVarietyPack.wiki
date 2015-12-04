@@ -1,8 +1,8 @@
 1. Go to the folder you installed the game in. (*gamefolder*)    
 Delete all mods inside your *Mods* folder except *Core*.  
 
-2. Open up the downloaded ModPack .zip file.    
-Extract everything to your *gamefolder* 
+2. Open up the downloaded ModPack .zip file. Open the *ModVarietyPack-x.xx* folder    
+Extract everything in there to your *gamefolder* 
 
 3. Run the Setup_ModVarietyPack file. This will create a new shortcut for you.    
 
